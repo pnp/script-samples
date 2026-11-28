@@ -46,7 +46,9 @@ m365 login --ensure
 $teams = @(m365 teams team list --output json | ConvertFrom-Json)
 
 $mappedObjects = foreach ($team in $teams) {
-    # Only the owners are needed, and the mail address is not returned unless it is asked for
+    # Only the owners are needed, and the mail address is not returned unless it is asked for.
+    # The CLI's Entra app needs User.ReadBasic.All besides GroupMember.Read.All: without it, Graph
+    # still lists the owners but returns their mail as null, so the Owners column stays empty.
     $ownersJson = m365 entra m365group user list --groupId $team.id --role Owner --properties "mail" --output json
     if ($LASTEXITCODE -ne 0) {
         Write-Warning "Could not read the owners of '$($team.displayName)', skipping it."
