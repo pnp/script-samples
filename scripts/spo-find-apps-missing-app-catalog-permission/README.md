@@ -114,7 +114,7 @@ Save the script as `Find-AppsMissingAppCatalogPermission.ps1` and run it:
 .\Find-AppsMissingAppCatalogPermission.ps1
 
 # For a specific tenant, with a CSV file
-.\Find-AppsMissingAppCatalogPermission.ps1 -TenantId "<tenant-id>" -CsvPath ".pps.csv"
+.\Find-AppsMissingAppCatalogPermission.ps1 -TenantId "<tenant-id>" -CsvPath ".\apps.csv"
 ```
 
 [!INCLUDE [More about Azure CLI](../../docs/includes/MORE-AZURECLI.md)]
