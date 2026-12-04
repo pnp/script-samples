@@ -1,0 +1,64 @@
+[
+  {
+    "name": "spo-report-library-approval-drafts",
+    "source": "pnp",
+    "title": "Report content approval and draft versions in document libraries",
+    "shortDescription": "Read-only report of versioning, content approval and draft status for every document library in one or more SharePoint sites.",
+    "url": "https://pnp.github.io/script-samples/spo-report-library-approval-drafts/README.html",
+    "longDescription": [
+      "Before you roll out AI search or Microsoft 365 Copilot on SharePoint content, it helps to know which document libraries hold files whose latest version is not approved or not published. For every visible document library the script reports versioning settings, version limits, whether content approval is required, draft item security, the number of files whose latest version is a minor (draft) version, and the number of Approved, Pending, Rejected, Draft and Scheduled files. Output is a CSV file and a short console summary. The script is read only."
+    ],
+    "creationDateTime": "2026-12-01",
+    "updateDateTime": "2026-12-01",
+    "products": [
+      "SharePoint",
+      "Microsoft Copilot"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.5.0"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Microsoft Copilot"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPList",
+      "Get-PnPListItem",
+      "Content Approval",
+      "Versioning",
+      "Drafts",
+      "Copilot readiness"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-report-library-approval-drafts/assets/preview.png",
+        "alt": "Preview of the sample Report content approval and draft versions in document libraries"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "jurjans",
+        "company": "",
+        "pictureUrl": "https://github.com/jurjans.png",
+        "name": "Kaspars Jurjans"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
