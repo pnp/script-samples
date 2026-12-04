@@ -133,6 +133,10 @@ Write-Host "Report saved to $OutputPath" -ForegroundColor Green
 
 ***
 
+## Source Credit
+
+Sample first appeared on [https://ksj.lv/en/sharepoint-tools/library-content-approval-report/](https://ksj.lv/en/sharepoint-tools/library-content-approval-report/)
+
 ## Contributors
 
 | Author(s) |
