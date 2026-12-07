@@ -1,0 +1,56 @@
+[
+  {
+    "name": "SPO - Empty Document Libraries Report",
+    "source": "pnp",
+    "title": "SPO - Empty Document Libraries Report",
+    "shortDescription": "Identify SharePoint Online document libraries containing zero items and export their details to a timestamped CSV report.",
+    "url": "https://pnp.github.io/script-samples/SPO%20-%20Empty%20Document%20Libraries%20Report/README.html",
+    "longDescription": [
+      "This PowerShell sample uses PnP PowerShell and certificate-based app-only authentication to find visible SharePoint Online document libraries that contain zero items.",
+      "The report exports library details, item counts, last modified dates, and execution audit information to a timestamped CSV file, helping administrators review unused or potentially redundant libraries."
+    ],
+    "creationDateTime": "2026-11-12",
+    "updateDateTime": "2026-11-12",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "1.11.0"
+      }
+    ],
+    "categories": [
+      "Report"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPList",
+      "Export-Csv",
+      "Disconnect-PnPOnline"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/SPO%20-%20Empty%20Document%20Libraries%20Report/assets/preview.png",
+        "alt": "Preview of the sample SPO - Empty Document Libraries Report"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "ojopiyo",
+        "company": "",
+        "pictureUrl": "https://github.com/ojopiyo.png",
+        "name": "Josiah Opiyo"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]

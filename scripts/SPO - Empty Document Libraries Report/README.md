@@ -157,6 +157,7 @@ Write-Host $OutputFile -ForegroundColor Green
 Disconnect-PnPOnline
 
 ```
+[!INCLUDE [More about PnP PowerShell](../../docfx/includes/MORE-PNPPS.md)]
 
 ## Usage
 
@@ -222,3 +223,4 @@ Upon completion, the script displays:
 |1.0|November 12, 2026|Initial release|
 
 [!INCLUDE [DISCLAIMER](../../docfx/includes/DISCLAIMER.md)]
+<img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/SPO - Empty Document Libraries Report" />
