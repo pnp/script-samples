@@ -1,0 +1,52 @@
+[
+  {
+    "name": "spo-risky-file-types-assessment",
+    "source": "pnp",
+    "title": "SPO - Risky File Types Assessment",
+    "shortDescription": "Performs a read-only assessment of a SharePoint Online document library to identify potentially risky file extensions and export file metadata to CSV.",
+    "url": "https://pnp.github.io/script-samples/spo-risky-file-types-assessment/README.html",
+    "longDescription": [
+      "Uses PnP.PowerShell and certificate-based Entra ID application authentication to scan a configured SharePoint Online document library. It identifies files with configured extensions, reports details including file size, creator, modifier, and URL, then exports a timestamped CSV and execution log. Detection is based on file extensions and does not determine whether files are malicious."
+    ],
+    "creationDateTime": "2026-11-12",
+    "updateDateTime": "2026-11-12",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [],
+    "categories": [
+      "Security",
+      "Report"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPListItem",
+      "SharePoint Online",
+      "File type assessment",
+      "Security"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-risky-file-types-assessment/assets/preview.png",
+        "alt": "Preview image unavailable for the Risky File Types Assessment sample"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "ojopiyo",
+        "company": "",
+        "pictureUrl": "https://github.com/ojopiyo.png",
+        "name": "Josiah Opiyo"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
