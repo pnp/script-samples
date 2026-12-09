@@ -1,0 +1,73 @@
+[
+  {
+    "name": "graph-copilot-license-assignment-report",
+    "source": "pnp",
+    "title": "Report who holds a Microsoft 365 Copilot license and how it was assigned",
+    "shortDescription": "Lists every Microsoft 365 Copilot license assignment, direct or through a group, and flags seats on disabled accounts, duplicate assignments and errors",
+    "url": "https://pnp.github.io/script-samples/graph-copilot-license-assignment-report/README.html",
+    "longDescription": [
+      "Lists every user holding a Microsoft 365 Copilot license and, for each assignment, whether it came directly or through a group, which group, and its state. Flags seats held by disabled accounts, users licensed both directly and through a group, assignments in error, and assignments where the Copilot apps service plan is turned off. Copilot SKUs are found by the M365_COPILOT_APPS service plan, so education and bundle SKUs are included. Read only, using Azure CLI for the token and Microsoft Graph."
+    ],
+    "creationDateTime": "2026-12-09",
+    "updateDateTime": "2026-12-09",
+    "products": [
+      "Copilot",
+      "Graph"
+    ],
+    "metadata": [
+      {
+        "key": "AZURE-CLI",
+        "value": "2.87.0"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Microsoft Copilot"
+    ],
+    "tags": [
+      "az login",
+      "az account get-access-token",
+      "Invoke-RestMethod",
+      "Microsoft Graph",
+      "licenseAssignmentStates",
+      "subscribedSkus"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/graph-copilot-license-assignment-report/assets/preview.png",
+        "alt": "Summary printed by the script for one Microsoft 365 Copilot SKU"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "company": "",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about Azure CLI and the commands",
+        "description": "Check out the Azure CLI documentation site to get started and for the reference to the commands.",
+        "url": "https://learn.microsoft.com/cli/azure/"
+      },
+      {
+        "name": "licenseAssignmentState resource type",
+        "description": "How Microsoft Graph reports whether a license was assigned directly or through a group, and its state.",
+        "url": "https://learn.microsoft.com/graph/api/resources/licenseassignmentstate"
+      },
+      {
+        "name": "Product names and service plan identifiers for licensing",
+        "description": "The SKUs and service plans, including the Microsoft 365 Copilot ones.",
+        "url": "https://learn.microsoft.com/entra/identity/users/licensing-service-plan-reference"
+      }
+    ]
+  }
+]
