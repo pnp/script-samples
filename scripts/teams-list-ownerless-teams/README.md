@@ -81,5 +81,5 @@ $mappedObjects | Export-Csv -Path ".\$fileName" -Encoding UTF8 -Delimiter ";" -F
 | [Dan Toft](https://Dan-Toft.dk) |
 
 
-[!INCLUDE [DISCLAIMER](../../docs/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/teams-list-ownerless-teams" aria-hidden="true" />
