@@ -9,7 +9,7 @@
       "Broad sharing links ('Anyone with the link' and 'People in your organization') are a common source of Microsoft Search and Copilot oversharing. This script finds them without walking every file: it reads the hidden groups SharePoint creates to back each link (named SharingLinks.<fileGuid>.<type>.<linkId>), so the work scales with how much is actually shared rather than with library size. It resolves those file GUIDs to paths in one pass, pulls the real link with Get-PnPFileSharingLink (the type in the group name is only a hint, the authoritative scope and access come from the cmdlet), and scores each link Low / Medium / High / Critical based on scope, View versus Edit, expiry, and password. Use -MinRisk to show only the links worth acting on, and -CsvPath to export."
     ],
     "creationDateTime": "2026-08-29",
-    "updateDateTime": "2026-08-29",
+    "updateDateTime": "2026-12-06",
     "products": [
       "SharePoint"
     ],
@@ -17,6 +17,10 @@
       {
         "key": "PNP-POWERSHELL",
         "value": "2.12.0"
+      },
+      {
+        "key": "CLI-FOR-MICROSOFT365",
+        "value": "12.1.0"
       }
     ],
     "categories": [
@@ -30,7 +34,11 @@
       "Get-PnPListItem",
       "Get-PnPFileSharingLink",
       "Get-PnPFolderSharingLink",
-      "Get-PnPWeb"
+      "Get-PnPWeb",
+      "m365 login",
+      "m365 status",
+      "spo file list",
+      "spo file sharinglink list"
     ],
     "thumbnails": [
       {
@@ -53,6 +61,11 @@
         "name": "Want to learn more about PnP PowerShell and the cmdlets",
         "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
         "url": "https://aka.ms/pnp/powershell"
+      },
+      {
+        "name": "Want to learn more about CLI for Microsoft 365 and its commands",
+        "description": "Check out the CLI for Microsoft 365 site to get started and for the command reference.",
+        "url": "https://aka.ms/cli-m365"
       }
     ]
   }
