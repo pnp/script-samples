@@ -4,7 +4,7 @@
 
 Broad sharing links — **"Anyone with the link"** and **"People in your organization"** — are a common source of Microsoft Search and Copilot oversharing. This script finds them on a site and risk-rates each one, so you can act on the exposure that matters first.
 
-It does **not** walk every file. Instead it discovers links through the hidden groups SharePoint creates to back each one — named `SharingLinks.<fileGuid>.<type>.<linkId>` — so the work scales with how much is actually shared, not with library size. Then it:
+The **PnP PowerShell** version does **not** walk every file. Instead it discovers links through the hidden groups SharePoint creates to back each one — named `SharingLinks.<fileGuid>.<type>.<linkId>` — so the work scales with how much is actually shared, not with library size. Then it:
 
 1. reads the `SharingLinks` groups to get the file GUIDs,
 2. resolves those GUIDs to file paths in one pass over the document libraries (`Get-PnPFile` has no `-UniqueId`, so a metadata match is the reliable resolution),
@@ -28,6 +28,119 @@ giving each link a **Low / Medium / High / Critical** rating. Use `-MinRisk` to 
 > Reading sharing links requires **Site Owner / Site Collection Administrator** rights on the site. Register an app for interactive sign-in once with `Register-PnPEntraIDAppForInteractiveLogin` and pass its client id with `-ClientId`.
 
 This is a focused, single-site sample. The full tool it is drawn from adds tenant-wide scanning, revoke-by-filter, and CSV/HTML reporting: [SharingLinkAudit](https://github.com/gvijaikumar9/SharingLinkAudit).
+
+> [!TIP]
+> Two flavors are provided below. The **PnP PowerShell** version discovers links through the hidden `SharingLinks` groups, so the work scales with how much is actually shared rather than with library size. The **CLI for Microsoft 365** version enumerates a library and checks each file's links directly — simpler, and a good fit for a quick audit of a single library. Both apply the **same risk scoring**, so they produce identical ratings.
+
+# [CLI for Microsoft 365 using PowerShell](#tab/cli-m365-ps)
+
+```powershell
+# Audit sharing links across a SharePoint document library using CLI for Microsoft 365.
+#
+# Companion to the PnP PowerShell version of this sample. It enumerates the files in a
+# library, lists each file's sharing links, and risk-rates every link (Low / Medium /
+# High / Critical) using the SAME scoring as the PnP PowerShell tab - so you can spot
+# "Anyone" and "People in your organization" oversharing before Microsoft Search and
+# Copilot surface it.
+#
+# Prerequisites: CLI for Microsoft 365 installed, and the signed-in account has at least
+# read access to the target site (Site Owner / Site Collection Administrator to see all
+# sharing links). Sign in first with: m365 login
+
+# --- Configuration ---
+$siteUrl    = "https://contoso.sharepoint.com/sites/Marketing"
+$libraryUrl = "Shared Documents"   # site- or server-relative library/folder path
+$minRisk    = "Low"                # Low | Medium | High | Critical - show links at or above this risk
+$csvPath    = ""                   # optional: a path to also export the rows as CSV
+
+# Ensure we are signed in
+$m365Status = m365 status --output text
+if ($m365Status -eq "Logged Out") {
+  m365 login
+}
+
+# Same scoring as the PnP PowerShell tab, so both flavors produce identical ratings.
+function Get-LinkRisk {
+  param([string]$Scope, [string]$LinkType, $Expiration, [bool]$HasPassword)
+  $score = 0
+  switch ($Scope) {
+    "anonymous"    { $score += 3 }   # "anyone with the link" - worst starting point
+    "organization" { $score += 1 }   # "anyone in the company" - real internal exposure
+    default        { $score += 0 }   # users / specific people - working as intended
+  }
+  if ($LinkType -eq "edit") { $score += 2 }
+  $broad = $Scope -in @("anonymous", "organization")
+  if ($broad -and -not $Expiration) { $score += 1 }                  # a broad link with no expiry lingers
+  if ($Scope -eq "anonymous" -and -not $HasPassword) { $score += 1 } # an anonymous link with no password is a plain open door
+
+  if     ($score -ge 5) { "Critical" }
+  elseif ($score -ge 3) { "High" }
+  elseif ($score -ge 1) { "Medium" }
+  else                  { "Low" }
+}
+
+$rank = @{ Low = 0; Medium = 1; High = 2; Critical = 3 }
+
+Write-Host "Enumerating files in '$libraryUrl' on $siteUrl ..." -ForegroundColor Cyan
+$files = @(m365 spo file list --webUrl $siteUrl --folderUrl $libraryUrl --fields "UniqueId,Name,ServerRelativeUrl" --recursive --output json | ConvertFrom-Json)
+Write-Host "Found $($files.Count) file(s). Checking sharing links..." -ForegroundColor Cyan
+
+$rows = [System.Collections.Generic.List[Object]]::new()
+
+foreach ($file in $files) {
+  # Skip the library's system 'Forms' folder (template/display pages, not user content)
+  if ($file.ServerRelativeUrl -match "/Forms/") { continue }
+
+  $linksJson = m365 spo file sharinglink list --webUrl $siteUrl --fileId $file.UniqueId --output json 2>$null
+  if ($LASTEXITCODE -ne 0) {
+    Write-Warning "Skipped '$($file.ServerRelativeUrl)' (sharing links could not be retrieved)."
+    continue
+  }
+
+  foreach ($link in @($linksJson | ConvertFrom-Json)) {
+    $scope = $link.link.scope   # anonymous | organization | users
+    $type  = $link.link.type    # view | edit
+
+    $recipients =
+      if ($link.grantedToIdentitiesV2) {
+        (@($link.grantedToIdentitiesV2 | ForEach-Object { $_.user.displayName }) -join "; ")
+      }
+      elseif ($scope -eq "organization") { "Everyone in the organization" }
+      elseif ($scope -eq "anonymous")    { "Anyone with the link" }
+      else { "(none resolved)" }
+
+    $rows.Add([pscustomobject]@{
+      File        = $file.Name
+      Scope       = $scope
+      Access      = $type
+      Recipients  = $recipients
+      Expiration  = $link.expirationDateTime
+      HasPassword = [bool]$link.hasPassword
+      RiskLevel   = Get-LinkRisk -Scope $scope -LinkType $type -Expiration $link.expirationDateTime -HasPassword ([bool]$link.hasPassword)
+      ItemPath    = $file.ServerRelativeUrl
+    })
+  }
+}
+
+$results = @($rows | Where-Object { $rank[$_.RiskLevel] -ge $rank[$minRisk] } |
+  Sort-Object @{ Expression = { $rank[$_.RiskLevel] }; Descending = $true }, File)
+
+if ($results.Count -eq 0) {
+  Write-Host "No sharing links at or above '$minRisk' risk found." -ForegroundColor Green
+  return
+}
+
+$results | Format-Table File, Scope, Access, Recipients, Expiration, HasPassword, RiskLevel -AutoSize
+$highCrit = @($results | Where-Object { $_.RiskLevel -in "High", "Critical" }).Count
+Write-Host "$($results.Count) link(s) found, $highCrit High or Critical." -ForegroundColor Cyan
+
+if ($csvPath) {
+  $results | Export-Csv -Path $csvPath -NoTypeInformation -Encoding UTF8
+  Write-Host "Report written to $csvPath" -ForegroundColor Green
+}
+```
+
+[!INCLUDE [More about CLI for Microsoft 365](../../docs/includes/MORE-CLIM365.md)]
 
 # [PnP PowerShell](#tab/pnpps)
 
