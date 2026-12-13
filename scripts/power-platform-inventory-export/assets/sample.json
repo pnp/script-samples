@@ -1,0 +1,69 @@
+[
+  {
+    "name": "power-platform-inventory-export",
+    "source": "pnp",
+    "title": "Export the Power Platform inventory to CSV",
+    "shortDescription": "Exports every app, flow and Copilot Studio agent in the tenant to CSV with the Power Platform inventory API, now that inventory data export is retired.",
+    "url": "https://pnp.github.io/script-samples/power-platform-inventory-export/README.html",
+    "longDescription": [
+      "Inventory data exports from the Power Platform admin center stop after December 1, 2026. This script reads the apps, flows and Copilot Studio agents of the tenant from the Power Platform inventory API and saves them to CSV, with environment, owner, dates, connectors and, for agents, harness, model and authentication."
+    ],
+    "creationDateTime": "2026-12-01",
+    "updateDateTime": "2026-12-01",
+    "products": [
+      "Power Platform",
+      "Power Apps",
+      "Power Automate"
+    ],
+    "metadata": [
+      {
+        "key": "AZURE-CLI",
+        "value": "2.87.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Data"
+    ],
+    "tags": [
+      "az account get-access-token",
+      "inventory",
+      "Copilot Studio",
+      "governance",
+      "Power Platform API"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/power-platform-inventory-export/assets/preview.png",
+        "alt": "Preview of the sample Export the Power Platform inventory to CSV"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "company": "",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about Azure CLI and the commands",
+        "description": "Check out the Azure CLI documentation site to get started and for the reference to the commands.",
+        "url": "https://learn.microsoft.com/cli/azure/"
+      },
+      {
+        "name": "Power Platform inventory API",
+        "description": "Authentication, query format and paging.",
+        "url": "https://learn.microsoft.com/power-platform/admin/inventory-api"
+      },
+      {
+        "name": "Compare data export inventory to the Power Platform inventory API",
+        "description": "Field mappings and known gaps.",
+        "url": "https://learn.microsoft.com/power-platform/admin/inventory-data-availability-differences"
+      }
+    ]
+  }
+]

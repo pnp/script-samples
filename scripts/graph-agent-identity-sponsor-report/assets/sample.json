@@ -1,0 +1,75 @@
+[
+  {
+    "name": "graph-agent-identity-sponsor-report",
+    "source": "pnp",
+    "title": "Find Microsoft Entra agent identities with no active sponsor",
+    "shortDescription": "Lists every Microsoft Entra agent identity with its blueprint, sponsors and owners, and flags the ones with no active sponsor",
+    "url": "https://pnp.github.io/script-samples/graph-agent-identity-sponsor-report/README.html",
+    "longDescription": [
+      "Lists every Microsoft Entra Agent ID agent identity in the tenant, such as the ones Copilot Studio creates for its agents, with its blueprint, sponsors and owners. Flags agent identities with no sponsor, whose sponsors are all disabled accounts, with neither a sponsor nor an owner, or that are disabled. Read only, using Azure CLI for the token and Microsoft Graph v1.0."
+    ],
+    "creationDateTime": "2026-12-10",
+    "updateDateTime": "2026-12-10",
+    "products": [
+      "Graph",
+      "Entra ID",
+      "Microsoft Copilot"
+    ],
+    "metadata": [
+      {
+        "key": "AZURE-CLI",
+        "value": "2.87.0"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Security"
+    ],
+    "tags": [
+      "az login",
+      "az account get-access-token",
+      "Invoke-RestMethod",
+      "Microsoft Graph",
+      "agentIdentity",
+      "sponsors",
+      "Microsoft Entra Agent ID"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/graph-agent-identity-sponsor-report/assets/preview.png",
+        "alt": "Summary printed by the script: agent identities, missing sponsors and blueprints"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "company": "",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about Azure CLI and the commands",
+        "description": "Check out the Azure CLI documentation site to get started and for the reference to the commands.",
+        "url": "https://learn.microsoft.com/cli/azure/"
+      },
+      {
+        "name": "Administrative relationships in Microsoft Entra Agent ID",
+        "description": "What owners, sponsors and managers of an agent identity are, and why every agent identity needs a sponsor.",
+        "url": "https://learn.microsoft.com/entra/agent-id/agent-owners-sponsors-managers"
+      },
+      {
+        "name": "List agentIdentity sponsors",
+        "description": "The Microsoft Graph call the script uses to read each agent identity's sponsors.",
+        "url": "https://learn.microsoft.com/graph/api/agentidentity-list-sponsors"
+      }
+    ]
+  }
+]

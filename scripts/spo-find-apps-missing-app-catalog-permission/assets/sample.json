@@ -1,0 +1,63 @@
+[
+  {
+    "name": "spo-find-apps-missing-app-catalog-permission",
+    "source": "pnp",
+    "title": "Find apps that may lose write access to the tenant app catalog",
+    "shortDescription": "Lists the apps with app-only SharePoint write access that don't have SharePointTenantSettings.ReadWrite.All, the permission tenant app catalog writes require from January 31, 2027.",
+    "url": "https://pnp.github.io/script-samples/spo-find-apps-missing-app-catalog-permission/README.html",
+    "longDescription": [
+      "From January 31, 2027, app-only writes to the SharePoint tenant app catalog need SharePointTenantSettings.ReadWrite.All on the Office 365 SharePoint Online resource. This script lists the service principals with app-only SharePoint write access, and flags those without the permission or with only the Microsoft Graph role of the same name."
+    ],
+    "creationDateTime": "2026-11-30",
+    "updateDateTime": "2026-11-30",
+    "products": [
+      "SharePoint",
+      "Azure"
+    ],
+    "metadata": [
+      {
+        "key": "AZURE-CLI",
+        "value": "2.87.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Security"
+    ],
+    "tags": [
+      "az account get-access-token",
+      "app catalog",
+      "SPFx",
+      "app-only",
+      "application permissions"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-find-apps-missing-app-catalog-permission/assets/preview.png",
+        "alt": "Preview of the sample Find apps that may lose write access to the tenant app catalog"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "company": "",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about Azure CLI and the commands",
+        "description": "Check out the Azure CLI documentation site to get started and for the reference to the commands.",
+        "url": "https://learn.microsoft.com/cli/azure/"
+      },
+      {
+        "name": "Configure app-only permissions for tenant App Catalog operations",
+        "description": "The requirement, the affected operations and how to grant the permission.",
+        "url": "https://learn.microsoft.com/sharepoint/dev/spfx/tenant-app-catalog-app-only-permissions"
+      }
+    ]
+  }
+]
