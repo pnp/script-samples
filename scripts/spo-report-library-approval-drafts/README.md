@@ -129,7 +129,7 @@ Write-Host ("Files not approved in libraries with content approval (pending, rej
 Write-Host "Report saved to $OutputPath" -ForegroundColor Green
 ```
 
-[!INCLUDE [More about PnP PowerShell](../../docs/includes/MORE-PNPPS.md)]
+[!INCLUDE [More about PnP PowerShell](../../site/docs/includes/MORE-PNPPS.md)]
 
 ***
 
@@ -144,5 +144,5 @@ Sample first appeared on [https://ksj.lv/en/sharepoint-tools/library-content-app
 | [Kaspars Jurjans](https://github.com/jurjans) |
 
 
-[!INCLUDE [DISCLAIMER](../../docs/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/spo-report-library-approval-drafts" aria-hidden="true" />

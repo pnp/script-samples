@@ -135,7 +135,7 @@ Save the script as `Export-PowerPlatformInventory.ps1` and run it:
 .\Export-PowerPlatformInventory.ps1 -Subscription "<subscription-id>" -OutputFolder "C:\Reports"
 ```
 
-[!INCLUDE [More about Azure CLI](../../docs/includes/MORE-AZURECLI.md)]
+[!INCLUDE [More about Azure CLI](../../site/docs/includes/MORE-AZURECLI.md)]
 ***
 
 ## Contributors
@@ -144,5 +144,5 @@ Save the script as `Export-PowerPlatformInventory.ps1` and run it:
 |-----------|
 | [Elliot Margot](https://github.com/OwnOptic) |
 
-[!INCLUDE [DISCLAIMER](../../docs/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/power-platform-inventory-export" alt="" width="1" height="1" aria-hidden="true" />

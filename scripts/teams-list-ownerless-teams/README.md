@@ -33,7 +33,7 @@ $MappedObjects | Select-Object -Property * | Export-Csv -Path ".\$fileName" -Enc
 
 ```
 
-[!INCLUDE [More about PnP PowerShell](../../docfx/includes/MORE-PNPPS.md)]
+[!INCLUDE [More about PnP PowerShell](../../site/docs/includes/MORE-PNPPS.md)]
 
 # [CLI for Microsoft 365](#tab/cli-m365-ps)
 
@@ -70,7 +70,7 @@ $fileName = "$(Get-Date -Format "yyyy-MM-dd")-GroupsWithFewerThan$($minimumRequi
 $mappedObjects | Export-Csv -Path ".\$fileName" -Encoding UTF8 -Delimiter ";" -Force
 
 ```
-[!INCLUDE [More about CLI for Microsoft 365](../../docfx/includes/MORE-CLIM365.md)]
+[!INCLUDE [More about CLI for Microsoft 365](../../site/docs/includes/MORE-CLIM365.md)]
 ***
 
 
