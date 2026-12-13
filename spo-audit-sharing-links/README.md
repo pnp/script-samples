@@ -140,7 +140,7 @@ if ($csvPath) {
 }
 ```
 
-[!INCLUDE [More about CLI for Microsoft 365](../../docs/includes/MORE-CLIM365.md)]
+[!INCLUDE [More about CLI for Microsoft 365](../../site/docs/includes/MORE-CLIM365.md)]
 
 # [PnP PowerShell](#tab/pnpps)
 
@@ -365,7 +365,7 @@ if ($CsvPath -and $rows.Count -gt 0) {
 }
 ```
 
-[!INCLUDE [More about PnP PowerShell](../../docs/includes/MORE-PNPPS.md)]
+[!INCLUDE [More about PnP PowerShell](../../site/docs/includes/MORE-PNPPS.md)]
 
 ***
 
@@ -379,5 +379,5 @@ Sample first appeared on [https://github.com/gvijaikumar9/SharingLinkAudit](http
 | --------- |
 | Vijay Kumar G |
 
-[!INCLUDE [DISCLAIMER](../../docs/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/spo-audit-sharing-links" aria-hidden="true" />

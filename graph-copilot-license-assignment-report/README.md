@@ -108,7 +108,7 @@ Write-Host ""
 Write-Host "Report saved to $OutputPath"
 
 ```
-[!INCLUDE [More about Azure CLI](../../docs/includes/MORE-AZURECLI.md)]
+[!INCLUDE [More about Azure CLI](../../site/docs/includes/MORE-AZURECLI.md)]
 ***
 
 ## Output
@@ -139,5 +139,5 @@ Write-Host "Report saved to $OutputPath"
 | [Elliot Margot](https://github.com/OwnOptic) |
 
 
-[!INCLUDE [DISCLAIMER](../../docs/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/graph-copilot-license-assignment-report" alt="" width="1" height="1" aria-hidden="true" />

@@ -43,7 +43,7 @@
 <p>The generated catalog, public sample copies, build output, and browser diagnostics are ignored. Do not commit them.</p>
 <h2 id="content-and-compatibility">Content and compatibility</h2><ul>
 <li><code>scripts/&lt;sample&gt;/README.md</code> and <code>assets/sample.json</code> remain the sample source of truth.</li>
-<li><code>docs/</code> holds contributor guides, shared includes, and retained assets. Keep shared include statements pointing to <code>../../docs/includes/</code>.</li>
+<li><code>site/docs/</code> holds contributor guides, shared includes, and retained assets. Keep sample include statements pointing to <code>../../site/docs/includes/</code>.</li>
 <li><code>site/scripts/config.mjs</code> defines product aliases, tool labels, and scenario categories. Unknown products fail validation rather than silently disappearing.</li>
 <li>The renderer supports existing tool tabs, admonitions, tables, relative images/downloads, and shared includes. It strips source view trackers before adding the page tracker.</li>
 <li>Existing <code>/&lt;sample&gt;/README.html</code> URLs redirect to <code>/samples/&lt;sample&gt;/</code>. Old by-product/by-tool/compact pages redirect to equivalent gallery state.</li>

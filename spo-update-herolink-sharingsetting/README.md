@@ -90,7 +90,7 @@ Write-host -f Green "Sharing Settings Report Generated Successfully!"
 write-host $("End time " + (Get-Date))
 ```
 
-[!INCLUDE [More about PnP PowerShell](../../docfx/includes/MORE-PNPPS.md)]
+[!INCLUDE [More about PnP PowerShell](../../site/docs/includes/MORE-PNPPS.md)]
 
 ## Source Credit
 
@@ -102,6 +102,6 @@ Sample first appeared on [SharePoint File/Folder hero link sharing settings upda
 |-----------|
 | [Reshmee Auckloo](https://github.com/reshmee011)|
 
-[!INCLUDE [DISCLAIMER](../../docfx/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/spo-update-herolink-sharingsetting" aria-hidden="true" />
