@@ -1,0 +1,66 @@
+[
+  {
+    "name": "spo-compare-lists-after-migration",
+    "source": "pnp",
+    "title": "Compare SharePoint lists and libraries after a migration",
+    "shortDescription": "After a migration, compare every list and library on the old site with its SharePoint Online copy: missing items, missing columns, changed values and file sizes.",
+    "url": "https://pnp.github.io/script-samples/spo-compare-lists-after-migration/README.html",
+    "longDescription": [
+      "Reads the old site (on-premises through Lists.asmx, or SharePoint Online) and the new SharePoint Online site, matches items without shared IDs, and reports lists, columns and items missing on the new site, items only on the new site, value differences column by column, and file size differences. Read-only on both sites."
+    ],
+    "creationDateTime": "2026-12-13",
+    "updateDateTime": "2026-12-13",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.4.1"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.1"
+      }
+    ],
+    "categories": [
+      "Data",
+      "Report"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPConnection",
+      "Get-PnPList",
+      "Get-PnPField",
+      "Get-PnPListItem",
+      "Invoke-WebRequest",
+      "Migration",
+      "Compare",
+      "Lists.asmx",
+      "SharePoint Server"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-compare-lists-after-migration/assets/preview.png",
+        "alt": "Preview of the sample Compare SharePoint lists and libraries after a migration"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "gcr81",
+        "company": "TenantCraft",
+        "pictureUrl": "https://github.com/gcr81.png",
+        "name": "Geri Crroj"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
