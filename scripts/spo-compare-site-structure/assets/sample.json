@@ -1,0 +1,61 @@
+[
+  {
+    "name": "spo-compare-site-structure",
+    "source": "pnp",
+    "title": "Check that a provisioned site matches a reference site",
+    "shortDescription": "Compares list settings, columns, content types, views and permission inheritance on two SharePoint sites, and explains every difference it ignores.",
+    "url": "https://pnp.github.io/script-samples/spo-compare-site-structure/README.html",
+    "longDescription": [
+      "Was the site built right? Reads a site you trust and a newly provisioned one, and lists every difference in list settings, columns, content types, views and permission inheritance. Values that differ on any two sites, such as list ids and URLs, are replaced before the comparison. What is ignored has a reason, and is counted and reported."
+    ],
+    "creationDateTime": "2026-12-15",
+    "updateDateTime": "2026-12-15",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.5.0"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.1"
+      }
+    ],
+    "categories": [
+      "Provision",
+      "Report"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPList",
+      "Get-PnPProperty",
+      "Get-PnPWeb",
+      "Invoke-PnPQuery"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-compare-site-structure/assets/preview.png",
+        "alt": "Output of the script: the differences between a reference site and a new site, and what was ignored"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "jeppesc11",
+        "company": "",
+        "pictureUrl": "https://github.com/jeppesc11.png",
+        "name": "Jeppe Spanggaard"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
