@@ -247,4 +247,4 @@ Write-Host "Script completed."
 
 
 [!INCLUDE [DISCLAIMER](../../docfx/includes/DISCLAIMER.md)]
-<img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/m365-set-out-of-office" aria-hidden="true" />
+<img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/intune-remove-primary-user-of-a-corporate-device" aria-hidden="true" />
