@@ -1,0 +1,69 @@
+[
+  {
+    "name": "graph-get-inactive-copilot-users",
+    "source": "pnp",
+    "title": "Find Microsoft 365 Copilot licenses nobody is using",
+    "shortDescription": "Reports users who hold a Microsoft 365 Copilot license but have not used Copilot in a set number of days, with a suggested action for each",
+    "url": "https://pnp.github.io/script-samples/graph-get-inactive-copilot-users/README.html",
+    "longDescription": [
+      "Joins the users assigned any SKU containing the M365_COPILOT_APPS service plan with the Microsoft 365 Copilot usage user detail report, and flags the ones with no Copilot activity within a threshold you choose. Each user gets a status and a suggested action, with a grace period for recently assigned licenses. Exports two CSV files and draws a summary in the console. Read only: it never removes a license."
+    ],
+    "creationDateTime": "2026-12-29",
+    "updateDateTime": "2026-12-29",
+    "products": [
+      "Graph",
+      "Microsoft Copilot"
+    ],
+    "metadata": [
+      {
+        "key": "GRAPH-POWERSHELL",
+        "value": "2.41.2"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.6.3"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Microsoft Copilot"
+    ],
+    "tags": [
+      "Connect-MgGraph",
+      "Invoke-MgGraphRequest",
+      "Export-Csv",
+      "Microsoft Graph",
+      "subscribedSkus",
+      "licenseAssignmentStates",
+      "getMicrosoft365CopilotUsageUserDetail"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/graph-get-inactive-copilot-users/assets/preview.png",
+        "alt": "Console summary of Copilot license usage by status, time since last use, app and department"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "divya-akula",
+        "company": "",
+        "pictureUrl": "https://github.com/divya-akula.png",
+        "name": "Divya Akula"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about Microsoft Graph PowerShell SDK and the cmdlets",
+        "description": "Check out the Microsoft Graph PowerShell SDK documentation site to get started and for the reference to the cmdlets.",
+        "url": "https://learn.microsoft.com/graph/powershell/get-started"
+      },
+      {
+        "name": "Microsoft 365 Copilot usage user detail report",
+        "description": "The Microsoft Graph report the script reads last activity dates from.",
+        "url": "https://learn.microsoft.com/microsoft-365-copilot/extensibility/api/admin-settings/reports/copilotreportroot-getmicrosoft365copilotusageuserdetail"
+      }
+    ]
+  }
+]
