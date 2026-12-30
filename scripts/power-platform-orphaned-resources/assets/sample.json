@@ -1,0 +1,71 @@
+[
+  {
+    "name": "power-platform-orphaned-resources",
+    "source": "pnp",
+    "title": "Find Power Platform agents, apps and flows whose owner has left",
+    "shortDescription": "Lists the Copilot Studio agents, apps and flows whose owner is disabled, deleted or missing in Microsoft Entra ID, from the Power Platform inventory API and Microsoft Graph.",
+    "url": "https://pnp.github.io/script-samples/power-platform-orphaned-resources/README.html",
+    "longDescription": [
+      "The Power Platform inventory only returns the object ID of each resource's owner. This script reads every Copilot Studio agent, app and flow from the inventory API, looks up each owner in Microsoft Entra ID with Microsoft Graph, and saves to CSV the resources whose owner is disabled, deleted, not found or missing, so they can be reassigned before they stop working."
+    ],
+    "creationDateTime": "2026-12-30",
+    "updateDateTime": "2026-12-30",
+    "products": [
+      "Power Platform",
+      "Power Apps",
+      "Power Automate",
+      "Entra ID"
+    ],
+    "metadata": [
+      {
+        "key": "AZURE-CLI",
+        "value": "2.94.1"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Security"
+    ],
+    "tags": [
+      "az account get-access-token",
+      "inventory",
+      "Copilot Studio",
+      "governance",
+      "Power Platform API",
+      "Microsoft Graph"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/power-platform-orphaned-resources/assets/preview.png",
+        "alt": "Preview of the sample Find Power Platform agents, apps and flows whose owner has left"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "company": "",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about Azure CLI and the commands",
+        "description": "Check out the Azure CLI documentation site to get started and for the reference to the commands.",
+        "url": "https://learn.microsoft.com/cli/azure/"
+      },
+      {
+        "name": "Power Platform inventory API",
+        "description": "Authentication, query format and paging.",
+        "url": "https://learn.microsoft.com/power-platform/admin/inventory-api"
+      },
+      {
+        "name": "Reassign ownership of orphaned agents with the Power Platform API",
+        "description": "What to do with an agent whose owner has left.",
+        "url": "https://learn.microsoft.com/microsoft-copilot-studio/admin-api-reassign-ownership-orphaned-agent"
+      }
+    ]
+  }
+]
