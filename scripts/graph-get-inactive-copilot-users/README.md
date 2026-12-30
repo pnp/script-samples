@@ -330,7 +330,7 @@ $report = foreach ($u in $users.Values) {
     elseif ($row) { $status = 'NoActivity' }
     else { $status = 'NotInReport' }
 
-    if (-not $u.accountEnabled) { $action = 'Reclaim: account is disabled' }
+    if (-not $u.accountEnabled) { $action = if ($isBundle) { 'Review: disabled account holds a suite license' } else { 'Reclaim: account is disabled' } }
     elseif ($status -in 'Active', 'GracePeriod') { $action = 'None' }
     elseif ($status -eq 'NotInReport') { $action = 'Check by hand: no usage record' }
     elseif ($isBundle) { $action = 'Review: Copilot is part of a suite license' }
