@@ -1,0 +1,81 @@
+[
+  {
+    "name": "intune-sync-devices-in-a-security-group",
+    "source": "pnp",
+    "title": "Sync all Intune devices in a security group using the Microsoft Graph API",
+    "shortDescription": "Syncs all Intune devices that are members of a security group using the Microsoft Graph.",
+    "url": "https://pnp.github.io/script-samples/intune-sync-devices-in-a-security-group/README.html",
+    "longDescription": [
+      "This script connects to Microsoft Graph and syncs all Intune devices that are members of a specified security group.",
+      "It identifies the devices added directly to the group and performs a sync operation via Graph API."
+    ],
+    "creationDateTime": "2026-12-31",
+    "updateDateTime": "2026-12-31",
+    "products": [
+      "Graph",
+      "Exchange",
+      "Entra ID"
+    ],
+    "metadata": [
+      {
+        "key": "CLI-FOR-MICROSOFT365",
+        "value": "5.5.0"
+      },
+      {
+        "key": "GRAPH-POWERSHELL",
+        "value": "1.11.0"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.2.1"
+      }
+    ],
+    "categories": [
+      "Configure",
+      "Security"
+    ],
+    "tags": [
+      "Connect-MgGraph",
+      "Invoke-MgGraphRequest",
+      "requiredResourceAccess",
+      "GroupMember.Read.All",
+      "DeviceManagementManagedDevices.Read.All",
+      "app registration",
+      "delegated permission",
+      "application permission"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/intune-sync-devices-in-a-security-group/assets/preview.png",
+        "alt": "Preview of the sample Sync all Intune devices in a security group"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "nelladath",
+        "company": "",
+        "pictureUrl": "https://github.com/nelladath.png",
+        "name": "Sujin Nelladath"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      },
+      {
+        "name": "Want to learn more about CLI for Microsoft 365 and the commands",
+        "description": "Check out the CLI for Microsoft 365 site to get started and for the reference to the commands.",
+        "url": "https://aka.ms/cli-m365"
+      },
+      {
+        "name": "Want to learn more about Microsoft Graph PowerShell SDK and the cmdlets",
+        "description": "Check out the Microsoft Graph PowerShell SDK documentation site to get started and for the reference to the cmdlets.",
+        "url": "https://learn.microsoft.com/graph/powershell/get-started"
+      }
+    ]
+  }
+]
