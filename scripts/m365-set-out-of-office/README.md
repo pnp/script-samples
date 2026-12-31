@@ -110,7 +110,7 @@ function Get-AADPermission {
 Get-AADPermission -ApiName $api -PermissionName $permission -Application
 
 ```
-[!INCLUDE [More about CLI for Microsoft 365](../../docfx/includes/MORE-CLIM365.md)]
+[!INCLUDE [More about CLI for Microsoft 365](../../site/docs/includes/MORE-CLIM365.md)]
 
 
 # [Microsoft Graph PowerShell](#tab/graphps)
@@ -203,7 +203,7 @@ Invoke-MgGraphRequest -Uri $URI -Method PATCH -Body $body -ContentType "applicat
 Write-Host "Automatic reply settings successfully applied for $userPrincipalName." -ForegroundColor Green
 
 ```
-[!INCLUDE [More about Microsoft Graph PowerShell SDK](../../docfx/includes/MORE-GRAPHSDK.md)]
+[!INCLUDE [More about Microsoft Graph PowerShell SDK](../../site/docs/includes/MORE-GRAPHSDK.md)]
 ***
 
 
@@ -214,5 +214,5 @@ Write-Host "Automatic reply settings successfully applied for $userPrincipalName
 | [Sujin Nelladath](https://github.com/nelladath) | (https://www.linkedin.com/in/sujin-nelladath-8911968a/)
 
 
-[!INCLUDE [DISCLAIMER](../../docfx/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/m365-set-out-of-office" aria-hidden="true" />

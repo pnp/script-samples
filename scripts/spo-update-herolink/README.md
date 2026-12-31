@@ -165,7 +165,7 @@ Write-host -f Green "Hero Links Report Generated Successfully!"
 write-host $("End time " + (Get-Date))
 ```
 
-[!INCLUDE [More about PnP PowerShell](../../docfx/includes/MORE-PNPPS.md)]
+[!INCLUDE [More about PnP PowerShell](../../site/docs/includes/MORE-PNPPS.md)]
 
 ## Source Credit
 
@@ -177,6 +177,6 @@ Sample first appeared on [SharePoint Hero Link Update](https://reshmeeauckloo.co
 |-----------|
 | [Reshmee Auckloo](https://github.com/reshmee011)|
 
-[!INCLUDE [DISCLAIMER](../../docfx/includes/DISCLAIMER.md)]
+[!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
 
 <img src="https://m365-visitor-stats.azurewebsites.net/script-samples/scripts/spo-update-herolink" aria-hidden="true" />
