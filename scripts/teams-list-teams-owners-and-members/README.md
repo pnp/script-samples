@@ -76,13 +76,14 @@ $msTeams = m365 teams team list | ConvertFrom-Json
 $msTeams | ForEach-Object {
 	$ExportVw = New-Object PSObject
 	$ExportVw | Add-Member -MemberType NoteProperty -name "Team Name" -value $_.displayName
+	# Some returned objects may not have a displayName. Omit unnamed entries.
 	$teamOwnerNames = "";
 	$teamMemberNames = "";
 	$teamGuestNames = "";
 	
-	$teamOwnerNames = (m365 teams user list --teamId $_.id --role Owner | ConvertFrom-Json | select -ExpandProperty displayName) -join ";"
-	$teamMemberNames = (m365 teams user list --teamId $_.id --role Member | ConvertFrom-Json | select -ExpandProperty displayName) -join ";"
-	$teamGuestNames = (m365 teams user list --teamId $_.id --role Guest | ConvertFrom-Json | select -ExpandProperty displayName) -join ";"
+	$teamOwnerNames = ((m365 teams user list --teamId $_.id --role Owner --output json | ConvertFrom-Json).displayName | Where-Object { $_ }) -join ";"
+	$teamMemberNames = ((m365 teams user list --teamId $_.id --role Member --output json | ConvertFrom-Json).displayName | Where-Object { $_ }) -join ";"
+	$teamGuestNames = ((m365 teams user list --teamId $_.id --role Guest --output json | ConvertFrom-Json).displayName | Where-Object { $_ }) -join ";"
 	
 	$ExportVw | Add-Member -MemberType NoteProperty -name "Team Owners" -value $teamOwnerNames
 	$ExportVw | Add-Member -MemberType NoteProperty -name "Team Members" -value $teamMemberNames
@@ -106,8 +107,11 @@ m365 logout
 
 | Author(s) |
 |-----------|
+| [Arbaz](https://github.com/Arbaz-hai) |
 | Reshmee Auckloo |
 | [Ganesh Sanap](https://ganeshsanapblogs.wordpress.com/about) |
+
+The CLI report fix is AI-assisted and based on the workaround reported in [issue #770](https://github.com/pnp/script-samples/issues/770).
 
 
 [!INCLUDE [DISCLAIMER](../../site/docs/includes/DISCLAIMER.md)]
