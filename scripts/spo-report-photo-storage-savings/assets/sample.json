@@ -1,0 +1,59 @@
+[
+  {
+    "name": "spo-report-photo-storage-savings",
+    "source": "pnp",
+    "title": "Report how much SharePoint storage photos use",
+    "shortDescription": "Find the libraries where photos fill up SharePoint storage and estimate how much smaller previews would save.",
+    "url": "https://pnp.github.io/script-samples/spo-report-photo-storage-savings/README.html",
+    "longDescription": [
+      "For all sites of the tenant or selected sites, this read-only script reports for every document library with photos the number of photos, the storage they use including older versions, and an estimate of how much smaller previews would save. The result is written to a CSV file."
+    ],
+    "creationDateTime": "2026-12-28",
+    "updateDateTime": "2026-12-28",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.1.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Data"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPTenantSite",
+      "Get-PnPList",
+      "Get-PnPListItem",
+      "storage",
+      "photos",
+      "images"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-report-photo-storage-savings/assets/preview.png",
+        "alt": "Console output listing libraries with the number of photos, used storage and estimated saving"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "smarterbusinessflo",
+        "company": "Smarter Business Solutions",
+        "pictureUrl": "https://github.com/smarterbusinessflo.png",
+        "name": "Florian Grasel"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
