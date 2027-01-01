@@ -1,0 +1,67 @@
+[
+  {
+    "name": "spo-report-site-permissions",
+    "source": "pnp",
+    "title": "Report who has access to what in SharePoint sites",
+    "shortDescription": "Read-only report of the permissions of one or more SharePoint sites, with SharePoint group members, sharing links, Everyone grants and guests, written to one CSV file.",
+    "url": "https://pnp.github.io/script-samples/spo-report-site-permissions/README.html",
+    "longDescription": [
+      "Before you switch on AI search or an AI assistant, it helps to know who can open what. For each site you name, the script reports the site and every visible list and library (also those that inherit their permissions), and with a switch every folder, file and list item with unique permissions. Each CSV row is one object, one principal, one permission level and one member: SharePoint groups are expanded to their members, sharing links are shown with their link kind, Everyone and Everyone except external users grants and guests are marked. Limited Access rows are left out by default. Output is one CSV file and a short console summary for each site. The script is read only."
+    ],
+    "creationDateTime": "2026-12-12",
+    "updateDateTime": "2026-12-12",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.5.0"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "Security"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPWeb",
+      "Get-PnPList",
+      "Get-PnPListItem",
+      "Get-PnPGroupMember",
+      "Invoke-PnPQuery",
+      "Permissions",
+      "Unique Permissions",
+      "SharePoint Groups",
+      "Sharing Links",
+      "Guests"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-report-site-permissions/assets/preview.png",
+        "alt": "Preview of the sample Report who has access to what in SharePoint sites"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "jurjans",
+        "company": "",
+        "pictureUrl": "https://github.com/jurjans.png",
+        "name": "Kaspars Jurjans"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
