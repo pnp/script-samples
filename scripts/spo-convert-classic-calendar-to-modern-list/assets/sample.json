@@ -1,0 +1,76 @@
+[
+  {
+    "name": "spo-convert-classic-calendar-to-modern-list",
+    "source": "pnp",
+    "title": "Convert a classic calendar to a modern list with calendar views",
+    "shortDescription": "Copy a classic SharePoint calendar into a modern custom list with modern calendar views, its columns, form layout, events and attachments.",
+    "url": "https://pnp.github.io/script-samples/spo-convert-classic-calendar-to-modern-list/README.html",
+    "longDescription": [
+      "Classic calendars never get the modern list experience. This script builds a modern custom list beside the old calendar, recreates columns, views and form layout, turns calendar views into modern calendar views and copies events with attachments and their original authors and dates."
+    ],
+    "creationDateTime": "2026-12-13",
+    "updateDateTime": "2026-12-13",
+    "products": [
+      "SharePoint"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.4.1"
+      },
+      {
+        "key": "POWERSHELL",
+        "value": "7.7.1"
+      }
+    ],
+    "categories": [
+      "Modernize",
+      "Data"
+    ],
+    "tags": [
+      "Connect-PnPOnline",
+      "Get-PnPList",
+      "New-PnPList",
+      "Set-PnPList",
+      "Get-PnPField",
+      "Set-PnPField",
+      "Get-PnPView",
+      "Add-PnPView",
+      "Set-PnPView",
+      "Get-PnPListItem",
+      "Add-PnPListItemAttachment",
+      "Get-PnPFile",
+      "Invoke-PnPSPRestMethod",
+      "Get-PnPContext",
+      "Invoke-PnPQuery",
+      "Get-PnPProperty",
+      "Get-PnPConnection",
+      "Disconnect-PnPOnline",
+      "Calendar",
+      "Migration"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-convert-classic-calendar-to-modern-list/assets/preview.png",
+        "alt": "Preview of the sample Convert a classic calendar to a modern list with calendar views"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "gcr81",
+        "company": "TenantCraft",
+        "pictureUrl": "https://github.com/gcr81.png",
+        "name": "Geri Crroj"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
