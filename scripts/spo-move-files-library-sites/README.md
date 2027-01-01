@@ -184,7 +184,7 @@ Write-Log "==== Script completed ====" Cyan
 
 ```PowerShell
 
-﻿param (
+param (
     [Parameter(Mandatory=$false)]
     [string]$SourceSiteUrl = "https://contoso.sharepoint.com/teams/app",
     [Parameter(Mandatory=$false)]
